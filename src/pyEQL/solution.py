@@ -773,7 +773,7 @@ class Solution(MSONable):
             in PHREEQC >= 3.4. [aq]_ [hc]_  See `get_diffusion_coefficient for` further details.
 
         References:
-            .. [aq] https://www.aqion.de/site/electrical-conductivity
+            .. [aq] https://aqion.de/site/electrical-conductivity
             .. [hc] https://www.hydrochemistry.eu/exmpls/sc.html
 
         See Also:
