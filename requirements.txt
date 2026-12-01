@@ -17,7 +17,7 @@ babel==2.19.0
     # via sphinx
 bcrypt==5.0.0
     # via paramiko
-bibtexparser==2.1.0
+bibtexparser==1.4.4
     # via pymatgen-core
 black==26.10.1
     # via pyeql (pyproject.toml)
@@ -61,7 +61,7 @@ dnspython==2.9.2
     # via
     #   maggma
     #   pymongo
-docutils==0.23
+docutils==0.22.4
     # via
     #   myst-parser
     #   sphinx
@@ -136,7 +136,7 @@ monty==2026.10.21
     #   pyeql (pyproject.toml)
     #   maggma
     #   pymatgen-core
-mpmath==1.4.1
+mpmath==1.3.0
     # via sympy
 msgpack==1.2.4
     # via maggma
@@ -145,6 +145,7 @@ mypy==2.4.1
 mypy-extensions==1.2.0
     # via
     #   black
+    #   librt
     #   mypy
 myst-parser==5.2.0
     # via pyeql (pyproject.toml)
@@ -181,6 +182,7 @@ packaging==26.4
     #   pytest
     #   sphinx
     #   tox
+    #   virtualenv
 palettable==3.3.3
     # via pymatgen-core
 pandas==3.1.1
@@ -254,7 +256,7 @@ pytest-cov==7.1.0
     # via pyeql (pyproject.toml)
 pytest-xdist==3.8.0
     # via pyeql (pyproject.toml)
-python-dateutil==4.0.0
+python-dateutil==2.9.0.post0
     # via
     #   botocore
     #   maggma
@@ -339,8 +341,6 @@ sympy==1.14.0
     # via pymatgen-core
 tabulate==0.10.0
     # via pymatgen-core
-tomli==2.5.0
-    # via coverage
 tomli-w==1.2.0
     # via tox
 tox==4.67.17
@@ -357,6 +357,7 @@ typing-extensions==4.16.0
     #   pint
     #   pydantic
     #   pydantic-core
+    #   pydantic-settings
     #   pydash
     #   referencing
     #   spglib
