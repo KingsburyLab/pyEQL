@@ -61,7 +61,12 @@ dnspython==2.9.2
     # via
     #   maggma
     #   pymongo
-docutils==0.23.1
+docutils==0.22.4 ; python_full_version < '3.13'
+    # via
+    #   myst-parser
+    #   sphinx
+    #   sphinx-rtd-theme
+docutils==0.23.1 ; python_full_version >= '3.13'
     # via
     #   myst-parser
     #   sphinx
@@ -315,13 +320,19 @@ snowballstemmer==3.1.1
     # via sphinx
 spglib==2.8.0
     # via pymatgen-core
-sphinx==9.0.4
+sphinx==9.0.4 ; python_full_version < '3.13'
     # via
     #   pyeql (pyproject.toml)
     #   myst-parser
     #   sphinx-rtd-theme
     #   sphinxcontrib-jquery
-sphinx-rtd-theme==3.1.0
+sphinx==9.2.0 ; python_full_version >= '3.13'
+    # via
+    #   pyeql (pyproject.toml)
+    #   myst-parser
+    #   sphinx-rtd-theme
+    #   sphinxcontrib-jquery
+sphinx-rtd-theme==3.1.1
     # via pyeql (pyproject.toml)
 sphinxcontrib-applehelp==2.0.0
     # via sphinx
