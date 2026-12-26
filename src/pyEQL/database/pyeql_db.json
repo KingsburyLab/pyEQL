@@ -20400,8 +20400,8 @@
         "transport": {
             "diffusion_coefficient": {
                 "data_type": "experimental",
-                "reference": "CRC",
-                "value": "1.984e-05 cm**2/s"
+                "reference": "CRC (calculated from the molar conductivity)",
+                "value": "9.92e-06 cm**2/s"
             }
         }
     },

@@ -222,6 +222,12 @@ def test_diffusion_transport(s1, s2):
     assert np.isclose(s_dilute.get_transport_number("Na+"), 0.396, atol=1e-3)
     assert np.isclose(s_dilute.get_transport_number("Cl-"), 0.604, atol=1e-3)
 
+    # Nernst-Einstein, D = RT * lambda / (z F)^2, with the molar conductivity of molybdate, 149 S cm2/mol (Marcus)
+    s_mo = Solution({"Na+": "2 mmol/L", "MoO4-2": "1 mmol/L"})
+    assert np.isclose(
+        s_mo.get_diffusion_coefficient("MoO4-2", activity_correction=False).magnitude, 9.92e-10, atol=1e-12
+    )
+
     # test setting a default value
     s2.default_diffusion_coeff = 0
     assert s2.get_diffusion_coefficient("Cs+").magnitude == 0
