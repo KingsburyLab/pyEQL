@@ -19,6 +19,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Database: the diffusion coefficient of `MoO4[-2]` was twice as large as its limiting conductivity allows. It is now
+  9.92e-06 cm**2/s instead of 1.984e-05.
 - `get_amount(<absent solute>, "fraction")` now returns `0` (the mole fraction of an absent solute) instead of
   raising `UndefinedUnitError`. (#454, @rkingsbury)
 
