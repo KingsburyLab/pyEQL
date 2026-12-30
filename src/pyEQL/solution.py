@@ -2201,21 +2201,14 @@ class Solution(MSONable):
         # loop through all the components and add their potential energy
         for item in self.components:
             try:
+                amount = self.get_amount(item, "mol")
+                # A component with zero moles contributes zero to the sum.
+                if amount.magnitude == 0:
+                    continue
                 if activity_correction is True:
-                    E += (
-                        ureg.R
-                        * self.temperature.to("K")
-                        * self.get_amount(item, "mol")
-                        * np.log(self.get_activity(item))
-                    )
+                    E += ureg.R * self.temperature.to("K") * amount * np.log(self.get_activity(item))
                 else:
-                    E += (
-                        ureg.R
-                        * self.temperature.to("K")
-                        * self.get_amount(item, "mol")
-                        * np.log(self.get_amount(item, "fraction"))
-                    )
-            # If we have a solute with zero concentration, we will get a ValueError
+                    E += ureg.R * self.temperature.to("K") * amount * np.log(self.get_amount(item, "fraction"))
             except ValueError:
                 continue
 

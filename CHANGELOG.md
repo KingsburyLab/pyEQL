@@ -19,6 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- `Solution.get_chemical_potential_energy()` now skips components with zero moles before taking their logarithms,
+  avoiding NaN results in both activity-corrected and ideal calculations. (#494)
+
 - `get_amount(<absent solute>, "fraction")` now returns `0` (the mole fraction of an absent solute) instead of
   raising `UndefinedUnitError`. (#454, @rkingsbury)
 
