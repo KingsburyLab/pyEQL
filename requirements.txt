@@ -4,7 +4,7 @@ aioitertools==0.13.0
     # via maggma
 alabaster==1.0.0
     # via sphinx
-annotated-types==0.8.0
+annotated-types==0.9.0
     # via pydantic
 ast-serialize==0.13.1
     # via mypy
@@ -15,19 +15,19 @@ attrs==26.1.0
     #   referencing
 babel==2.19.0
     # via sphinx
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via paramiko
-bibtexparser==1.4.4
+bibtexparser==2.1.1
     # via pymatgen-core
-black==26.10.1
+black==26.12.0
     # via pyeql (pyproject.toml)
-boto3==1.44.13
+boto3==1.45.9
     # via maggma
-botocore==1.44.13
+botocore==1.45.9
     # via
     #   boto3
     #   s3transfer
-cachetools==8.0.3
+cachetools==8.0.5
     # via tox
 certifi==2026.11.20
     # via requests
@@ -49,26 +49,26 @@ colorama==0.4.6
     # via tox
 contourpy==1.3.3
     # via matplotlib
-coverage==7.17.5
+coverage==7.18.1
     # via pytest-cov
-cryptography==50.0.2
+cryptography==51.0.1
     # via paramiko
 cycler==0.12.1
     # via matplotlib
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 dnspython==2.9.2
     # via
     #   maggma
     #   pymongo
-docutils==0.22.4
+docutils==0.23.2
     # via
     #   myst-parser
     #   sphinx
     #   sphinx-rtd-theme
 execnet==2.1.2
     # via pytest-xdist
-filelock==4.3.2
+filelock==4.7.0
     # via
     #   python-discovery
     #   tox
@@ -83,9 +83,9 @@ iapws==1.5.5
     # via pyeql (pyproject.toml)
 identify==2.6.20
     # via pre-commit
-idna==3.20
+idna==3.22
     # via requests
-imagesize==2.0.1
+imagesize==2.0.2
     # via sphinx
 iniconfig==2.3.1
     # via pytest
@@ -111,13 +111,13 @@ kiwisolver==1.5.1
     # via matplotlib
 librt==0.17.0
     # via mypy
-linkify-it-py==2.2.0
+linkify-it-py==2.2.3
     # via myst-parser
-lxml==6.2.0
+lxml==6.2.1
     # via pymatgen-core
-maggma==0.78.0
+maggma==0.78.1
     # via pyeql (pyproject.toml)
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via
     #   mdit-py-plugins
     #   myst-parser
@@ -125,7 +125,7 @@ markupsafe==3.0.4
     # via jinja2
 matplotlib==3.11.2
     # via pymatgen-core
-mdit-py-plugins==0.7.0
+mdit-py-plugins==0.8.0
     # via myst-parser
 mdurl==0.1.2
     # via markdown-it-py
@@ -136,20 +136,20 @@ monty==2026.10.21
     #   pyeql (pyproject.toml)
     #   maggma
     #   pymatgen-core
-mpmath==1.3.0
+mpmath==1.4.1
     # via sympy
 msgpack==1.2.4
     # via maggma
-mypy==2.4.1
+mypy==2.5.0
     # via pyeql (pyproject.toml)
 mypy-extensions==1.2.0
     # via
     #   black
     #   librt
     #   mypy
-myst-parser==5.2.0
+myst-parser==5.2.1
     # via pyeql (pyproject.toml)
-narwhals==2.29.0
+narwhals==2.31.0
     # via plotly
 networkx==3.6.1
     # via pymatgen-core
@@ -185,7 +185,7 @@ packaging==26.4
     #   virtualenv
 palettable==3.3.3
     # via pymatgen-core
-pandas==3.1.1
+pandas==3.1.2
     # via
     #   maggma
     #   pymatgen-core
@@ -203,13 +203,13 @@ pillow==13.0.0
     # via matplotlib
 pint==0.25.3
     # via pyeql (pyproject.toml)
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via
     #   black
     #   pint
     #   tox
     #   virtualenv
-plotly==7.2.0
+plotly==7.3.0
     # via pymatgen-core
 pluggy==1.7.0
     # via
@@ -226,26 +226,26 @@ pydantic==2.14.4
     #   pydantic-settings
 pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
     # via maggma
 pydash==8.1.0
     # via maggma
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   pytest
     #   sphinx
 pymatgen-core==2026.10.31
     # via pyeql (pyproject.toml)
-pymongo==4.20.2
+pymongo==4.20.3
     # via maggma
 pynacl==1.6.2
     # via paramiko
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via
     #   bibtexparser
     #   matplotlib
     #   periodictable
-pyproject-api==1.12.6
+pyproject-api==1.14.2
     # via tox
 pytest==9.2.0
     # via
@@ -254,25 +254,25 @@ pytest==9.2.0
     #   pytest-xdist
 pytest-cov==7.1.0
     # via pyeql (pyproject.toml)
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
     # via pyeql (pyproject.toml)
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via
     #   botocore
     #   maggma
     #   matplotlib
     #   pandas
-python-discovery==1.9.8
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via pydantic-settings
 pytokens==0.4.1
     # via black
 pytz==2026.6
     # via mongomock-ng
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   myst-parser
     #   pre-commit
@@ -296,9 +296,9 @@ ruamel-yaml==0.19.1
     # via
     #   maggma
     #   monty
-ruff==0.17.6
+ruff==0.17.8
     # via pyeql (pyproject.toml)
-s3transfer==0.19.3
+s3transfer==0.19.5
     # via boto3
 scipy==1.17.1
     # via
@@ -311,7 +311,7 @@ setuptools==84.2.1
     # via pyeql (pyproject.toml)
 six==1.17.0
     # via python-dateutil
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via sphinx
 spglib==2.8.0
     # via pymatgen-core
@@ -321,7 +321,7 @@ sphinx==9.0.4
     #   myst-parser
     #   sphinx-rtd-theme
     #   sphinxcontrib-jquery
-sphinx-rtd-theme==3.1.0
+sphinx-rtd-theme==3.1.1
     # via pyeql (pyproject.toml)
 sphinxcontrib-applehelp==2.0.0
     # via sphinx
@@ -343,9 +343,9 @@ tabulate==0.10.0
     # via pymatgen-core
 tomli-w==1.2.0
     # via tox
-tox==4.67.17
+tox==4.71.1
     # via pyeql (pyproject.toml)
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   maggma
     #   pymatgen-core
@@ -369,11 +369,11 @@ typing-inspection==0.4.5
     #   pydantic-settings
 uncertainties==3.2.3
     # via pymatgen-core
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   botocore
     #   requests
-virtualenv==21.15.14
+virtualenv==21.19.0
     # via
     #   pre-commit
     #   tox
